@@ -39,3 +39,8 @@
  .b-row p{margin:0}.b-row p::before{display:none}
  .b-cards{grid-template-columns:1fr 1fr}
 }
+/* e-mail beside the "List your business" buttons */
+.x-mail{font-weight:600;overflow-wrap:anywhere}
+.x-hero .x-mail,.x-hero .x-mail a{color:#fff}
+.x-end .x-mail a{color:var(--teal)}
+@media(max-width:420px){.x-ctas .x-mail{width:100%;text-align:center}}
