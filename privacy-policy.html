@@ -28,7 +28,7 @@
 <body>
 <header><div class="wrap">
   <h1>RESCUE Privacy Policy</h1>
-  <p>Last updated: 1 December 2026</p>
+  <p>Last updated: 3 December 2026</p>
 </div></header>
 <main>
 
@@ -94,7 +94,7 @@
     <li><strong>Owner account</strong> – your name, email address and phone number, and a password that is handled by Google Firebase Authentication (we never see it). Password-reset emails are sent through Firebase.</li>
     <li><strong>Business details</strong> – your property's name, contact and WhatsApp numbers, location (map coordinates), country, currency, time zone, rooms, prices, menu and halls, and any social media links you add. These are shown publicly to guests in the RESCUE app. When you add a Facebook “share” link, our server asks Facebook where the link leads.</li>
     <li><strong>Payment account details</strong> – the mobile money and bank details you add so guests can pay you (account name, account number, bank name, branch and, for international transfers, SWIFT code), and optional payment instructions. These are shown to guests who book with you.</li>
-    <li><strong>Staff</strong> – for each staff member: name, roles and whether they are active. Staff sign in with a PIN, which we store only in a securely hashed form. Staff are not asked for an email address or phone number. The app also calculates a reliability score for staff who check guests in (see <a href="#automated">Automated decisions and profiling</a>).</li>
+    <li><strong>Staff</strong> – for each staff member: name, roles and whether they are active. Staff sign in with a PIN, which we store only in a securely hashed form. Staff are not asked for an email address or phone number.</li>
     <li><strong>Business activity records</strong> – reservations, check-ins and check-outs, shifts, sales, tabs, stock counts, payments recorded against bookings, and an activity log of staff actions, and alerts shown to staff (both may include staff and guest names).</li>
     <li><strong>Subscription records</strong> – your plan, billing currency, the amounts, dates, method and reference of subscription payments you make to RescueApps. Subscriptions are paid outside the app; no card details are collected in the app.</li>
     <li><strong>Notification tokens</strong> – for owners and staff who allow notifications, so we can send booking and business updates.</li>
@@ -158,7 +158,7 @@
     <li>Rating places: working out each lodge's trust score and star rating from how it keeps its availability and room status up to date.</li>
     <li>Keeping backup copies and a short recovery history of our database so we can restore it after a fault.</li>
     <li>Sending a business's staff alerts and notifications about its bookings, orders and activity.</li>
-    <li>Letting a business manage its team and account for its work: staff records, activity logs and the staff reliability score.</li>
+    <li>Letting a business manage its team and account for its work: staff records and activity logs.</li>
     <li>Setting up lodges: lodge owners' and managers' contact details, the payment account details we record for a lodge before its owner takes over, answers sent through the private web form, and audit logs in RESCUE OFFICE.</li>
     <li>Lodge invitations (see <a href="#inviting-a-lodge">Inviting a lodge</a>).</li>
     <li>Answering messages you send us.</li>
@@ -237,7 +237,7 @@
     <dt>Records of blocked guest accounts</dt><dd>A business's own block stays until that business removes it. A block across all businesses stays until we lift it; its record is kept for 24 months after it is lifted. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Business owner account</dt><dd>Until the owner deletes it.</dd>
     <dt>A closed property and its business records</dt><dd>Until the owner asks us to erase them; we then erase them within 30 days. In any case, the personal details in a closed property are erased 24 months after it closes. <em>Applied automatically before 1 April 2027.</em></dd>
-    <dt>Staff records</dt><dd>When an owner removes a staff member, their PIN, sign-in access and reliability score are deleted. Their name can remain on past records for as long as each of those records is kept.</dd>
+    <dt>Staff records</dt><dd>When an owner removes a staff member, their PIN and sign-in access are deleted. Their name can remain on past records for as long as each of those records is kept.</dd>
     <dt>Staff activity logs and check-in records</dt><dd>24 months. A check-in record holds the room, the check-in and due times, the stay's length and price, the number of guests, a link to the booking, and the name of the person who checked the guest in (and, if it was cancelled, who cancelled it and any note they typed). It holds no guest name or phone number: those are on the booking (see above). Some activity-log entries name the guest, for example when a request lapses or is withdrawn; they are kept for the same 24 months. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Staff alerts (messages shown to a business's staff in the RESCUE Business app)</dt><dd>90 days after the alert is created. Some alerts name the guest, for example a new room request, a payment the guest says they have made, or a guest reporting that they have left. This deletion is not yet applied: today no alert is deleted, and when staff dismiss an alert it is only hidden. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Guest names after a guest deletes their account</dt><dd>Deleting a guest account does not yet remove the guest's name from staff activity-log entries or staff alerts at the businesses concerned. Until it does, these names are kept as described above for activity logs and alerts. The names will be removed when the account is deleted. <em>Applied automatically before 1 April 2027.</em></dd>
@@ -258,7 +258,6 @@
 <section id="automated">
   <h2>Automated decisions and profiling</h2>
   <p><strong>A block across all businesses.</strong> Staff at a business can block a guest account that misuses the service. When staff at three different businesses have each blocked the same account, our system <strong>automatically</strong> blocks that account everywhere: it can then no longer request a room, a venue or a quote, or place a table order, at any business on RESCUE. Each business's block is a decision by a person; the block across all businesses is automatic. A business removing its own block does not lift it, and it does not end by itself. We review a block across all businesses when the guest asks us to, by writing to <a href="mailto:privacy@rescueapps.com">privacy@rescueapps.com</a>, or when we notice a pattern. If we lift it, that does not remove a single business's own block, which stays until that business removes it.</p>
-  <p><strong>Staff reliability score (profiling).</strong> For staff who check guests in, RESCUE works out a score from 0 to 100 each night: the share of their check-ins in the last 30 days where the room was marked ready on time. Only the business owner can see it. RESCUE takes no action because of it.</p>
   <p><strong>Ratings of places.</strong> The system automatically calculates a trust score for each lodge, from how consistently it keeps its availability up to date, how often rooms were marked ready on time in the last 30 days, and whether the lodge is verified. It can be shown as a star rating.</p>
   <p><strong>Fixed rules.</strong> Some things happen automatically by fixed rules, without profiling: for example, some requests, holds and unpaid orders lapse or are cancelled after a set time, too many requests in a short time are refused, and some features stop when a subscription ends.</p>
 </section>
