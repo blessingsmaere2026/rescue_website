@@ -28,7 +28,7 @@
 <body>
 <header><div class="wrap">
   <h1>RESCUE Privacy Policy</h1>
-  <p>Last updated: 21 December 2026</p>
+  <p>Last updated: 26 December 2026</p>
 </div></header>
 <main>
 
@@ -61,6 +61,8 @@
     <li><strong>Blocks</strong> – if a business blocks your account for misuse, we keep a record of the block, including any reason its staff type (see <a href="#automated">Automated decisions and profiling</a>).</li>
     <li><strong>Device and performance information</strong> – Google Firebase services (App Check, Play Integrity, Cloud Messaging, Performance Monitoring and Analytics) process device identifiers and app performance data to protect the service from abuse and keep it fast (see <a href="#google-collects">Information Google collects</a> and <a href="#ip-addresses">IP addresses and limits against abuse</a>).</li>
     <li><strong>Anonymous view counts</strong> – we record that a listing was viewed, without any information about who viewed it.</li>
+    <li><strong>After your stay</strong> – after you check out, the app may ask you “Was it as shown in RESCUE?”. It stops asking once you answer or close the question. If you answer or close the question, we save the lodge, your booking reference, your account, your answer (yes, no or closed), the check-out time and the time you answered. Your phone also keeps a list of the questions you closed, so it does not ask again.</li>
+    <li><strong>Notices about payment details</strong> – we may notify you if a business you booked changes its payment details. We keep a note of when we last told you, and about which business, until you delete your account.</li>
   </ul>
 </section>
 
@@ -97,7 +99,8 @@
     <li><strong>Staff</strong> – for each staff member: name, roles and whether they are active. Staff sign in with a PIN, which we store only in a securely hashed form. Staff are not asked for an email address or phone number.</li>
     <li><strong>Business activity records</strong> – reservations, check-ins and check-outs, shifts, sales, tabs, stock counts, payments recorded against bookings, and an activity log of staff actions, and alerts shown to staff (both may include staff and guest names).</li>
     <li><strong>Subscription records</strong> – your plan, billing currency, the amounts, dates, method and reference of subscription payments you make to RescueApps. Subscriptions are paid outside the app; no card details are collected in the app.</li>
-    <li><strong>Notification tokens</strong> – for owners and staff who allow notifications, so we can send booking and business updates.</li>
+    <li><strong>Notification tokens</strong> – for owners and staff who allow notifications, so we can send booking and business updates. For owners we also keep the tokens of up to 5 earlier phones the account was signed in on, to send a security warning when a payment account or a contact detail changes.</li>
+    <li><strong>Payment and contact change records</strong> – when a payment account or a business or owner contact detail is added, changed or removed, we keep what changed, when and, where known, who did it (name or role, or an account ID). For numbers we keep only the last 3 digits. We never keep the email address or the instruction text in these records. For payment accounts we also keep the account name, the bank or mobile money provider, the branch and similar details, with numbers shortened the same way. We note which phones the warning reached, as a coded value. The business owner is told.</li>
     <li><strong>Actions waiting to be sent (kept on the phone)</strong> – if the connection drops, the app keeps a queue on the phone of actions it still has to send: sales, check-ins and room changes, and restaurant tickets, with the staff member's name and the items, amounts and rooms involved. Each action is removed from the phone once it has been sent. If our server refuses a check-in or room change, it is removed from the phone. If it refuses a sale, the sale stays on the phone, marked as refused, until a staff member marks it as seen. If it refuses a restaurant ticket action, it stays until a staff member retries it and it goes through. An action that still could not be sent after several tries also stays until a staff member retries it and it goes through. None of these clears by itself; otherwise they stay until the app's data is cleared on the phone, for example by uninstalling the app.</li>
     <li><strong>Device location</strong> – used only when you tap “Use my location” while setting your property's position on the map. Only the coordinates you save are stored.</li>
     <li><strong>App protection</strong> – Google Firebase App Check and Play Integrity process device attestation information to protect the service from abuse.</li>
@@ -128,6 +131,8 @@
     <li>To let owners and their staff run their business, and to manage subscriptions.</li>
     <li>To send notifications about bookings, orders and business activity.</li>
     <li>To keep the service secure and prevent abuse.</li>
+    <li>To warn business owners when payment or contact details change, and so that we may tell guests with a booking when payment details change, so that money is not sent to the wrong person.</li>
+    <li>To learn whether what RESCUE shows about a lodge matches what guests find.</li>
   </ul>
   <p>We do not sell your data. RESCUE has no advertising. The RESCUE guest app uses Google Firebase Analytics to understand, in aggregate, how the app is used — for example which screens are opened and whether booking steps are completed. Each event records the lodge's ID and country, the type of space and the screen it came from, a random app-instance ID created by Firebase, basic device and app information, and an approximate location (city or region) that Google derives from your connection. It does not include your name, phone number, email address or account. We do not use the advertising ID or advertising personalisation, and we do not sell or share this data for advertising. You can switch this off at any time in the app: Profile &gt; Share anonymous usage data. The RESCUE Business app does not use Firebase Analytics.</p>
 </section>
@@ -162,6 +167,8 @@
     <li>Setting up lodges: lodge owners' and managers' contact details, the payment account details we record for a lodge before its owner takes over, answers sent through the private web form, and audit logs in RESCUE OFFICE.</li>
     <li>Lodge invitations (see <a href="#inviting-a-lodge">Inviting a lodge</a>).</li>
     <li>Answering messages you send us.</li>
+    <li>Protecting businesses and guests from payment fraud: records of payment and contact changes, security warnings to owners (including to earlier phones), and notices to guests with a booking.</li>
+    <li>Asking guests after a stay whether the lodge was as shown, to keep listings accurate.</li>
   </ul>
   <h3>Consent</h3>
   <p>We do not currently rely on consent as our legal basis for the purposes above. Your phone asks your permission before an app can send you notifications or use your location, and you can withdraw that permission in your phone settings at any time.</p>
@@ -174,15 +181,16 @@
 
 <section id="report-a-problem">
   <h2>Reporting a problem with a listing</h2>
-  <p>If something shown in the RESCUE app was wrong (for example a room shown as free was full), you can report it. You need to be signed in with Google, or in a stay opened with a room code, so that we can follow up. We collect what you reported, the message if you write one, what the app was showing you, and the times you looked and sent the report. We use it to check and correct listings and to protect other guests.</p>
+  <p>If something shown in the RESCUE app was wrong (for example a room shown as free was full), you can report it. You need to be signed in with Google, or in a stay opened with a room code, so that we can follow up. We collect what you reported, the message if you write one, what the app was showing you, the times you looked and sent the report, your account, and whether our records show that you had stayed there. We also record what happens next: whether the business was told or says it is fixed, notes our team adds, and when the report was closed. We use it to check and correct listings and to protect other guests.</p>
   <ul>
     <li><strong>Anonymous by default.</strong> The business you report is told what the problem was and when, and sees what the app showed. It does not receive your name or phone number unless you choose to share them in the report.</li>
     <li><strong>The message you write is shown to the business.</strong> It is sent to the business whether or not you share your name and phone number. Do not put anything in the message that you do not want the business to read. Even without your name and phone number, the business may be able to work out who you are from the message, the times or what the app showed, for example if only one guest came at that time.</li>
     <li><strong>Name and phone only if you choose.</strong> If you turn on sharing, the business also receives your name and the phone number you give, and can call or message you. This is off unless you turn it on.</li>
     <li><strong>What RESCUE sees.</strong> RescueApps staff who handle reports see the whole report: the reason, your message, what the app showed, the times, and your name, phone number and email address, whether or not you share them with the business.</li>
     <li><strong>Limits against abuse.</strong> A guest can send up to 3 reports a day, and one per business a day. To apply this we keep a short-lived counter linked to a coded form of your account ID (see <a href="#ip-addresses">IP addresses and limits against abuse</a>). A business can also block an account that misuses the service (see <a href="#automated">Automated decisions and profiling</a>).</li>
-    <li><strong>How long we keep it.</strong> We keep the message and contact details of a report for 12 months, then remove them; only counts of reports remain (see <a href="#retention">How long we keep it</a>).</li>
+    <li><strong>How long we keep it.</strong> We keep the message and contact details of a report, and our team’s notes on it, for 12 months, then remove them; only counts of reports remain (see <a href="#retention">How long we keep it</a>).</li>
   </ul>
+  <p><strong>“Was it as shown in RESCUE?”</strong> After a stay, the app may ask you this, between 3 hours and 7 days after check-out. It stops asking once you answer or close the question. It is not sent as a notification. Your answer is not shown to other guests or to the business, and it does not change a lodge's trust score or place in the list. RESCUE administrators can read it. Answering No also opens the report screen; a report is sent only if you press send. We can switch the question off for a business that asks us to.</p>
 </section>
 
 <section>
@@ -244,13 +252,16 @@
   <p><strong>When these periods start to apply.</strong> Some of the periods below are not yet applied by our systems. They are marked “<em>Applied automatically before 1 April 2027.</em>” The automatic jobs that delete or anonymise those records will be built and running before 1 April 2027. Until then, a record that passes its period is not yet deleted or anonymised; it will be when the job first runs.</p>
   <dl>
     <dt>Your guest account (Google sign-in details)</dt><dd>While the account exists. Deleted when you delete your account.</dd>
-    <dt>Notification tokens</dt><dd>Removed when you sign out or delete your account.</dd>
+    <dt>Notification tokens</dt><dd>Removed when you sign out or delete your account. An owner's earlier phones are kept for security warnings: they are not used after 90 days, but may stay stored until the next clean-up. All are deleted when the owner deletes their account.</dd>
+    <dt>Notices about payment details</dt><dd>The latest is kept until you delete your account; older ones are removed sooner.</dd>
     <dt>Bookings, orders, quote requests and stays</dt><dd>Guest names, phone numbers and notes are removed 24 months after the stay or event date, and 6 months after a request that never became a booking. Dates, amounts and items stay for the business's accounts. If you delete your account, your personal details are removed from these records sooner (see below). <em>Applied automatically before 1 April 2027.</em></dd>
-    <dt>Problem reports (message and contact details)</dt><dd>12 months after the report is sent. Then the message and the contact details (name and phone number, if you shared them) are removed, and only counts of reports remain. <em>Not yet applied automatically: this clean-up will be running before December 2027, when the first reports turn 12 months old.</em></dd>
+    <dt>Problem reports (message, contact details and our team’s notes)</dt><dd>12 months after the report is sent. Then the message, the contact details (name and phone number, if you shared them) and our team’s notes on the report are removed, and only counts of reports remain. <em>Not yet applied automatically: this clean-up will be running before December 2027, when the first reports turn 12 months old.</em></dd>
+    <dt>Answers to “Was it as shown in RESCUE?”</dt><dd>12 months after you answer, then deleted or made anonymous. <em>Not yet applied automatically: this clean-up will be running before December 2027.</em></dd>
     <dt>Stay codes and stay sessions</dt><dd>The session ends at checkout. The records are deleted 30 days after checkout. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Bar customers and tabs</dt><dd>While there is a balance, then 24 months after the last activity. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Records of blocked guest accounts</dt><dd>A business's own block stays until that business removes it. A block across all businesses stays until we lift it; its record is kept for 24 months after it is lifted. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Business owner account</dt><dd>Until the owner deletes it.</dd>
+    <dt>Payment and contact change records</dt><dd>Kept while the business uses RESCUE, and erased within 30 days of a valid erasure request. Names and account IDs in them are removed 24 months after a business closes, the same as its other records. Owners and staff cannot delete them themselves. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>A closed property and its business records</dt><dd>Until the owner asks us to erase them; we then erase them within 30 days. In any case, the personal details in a closed property are erased 24 months after it closes. <em>Applied automatically before 1 April 2027.</em></dd>
     <dt>Staff records</dt><dd>When an owner removes a staff member, their PIN and sign-in access are deleted. Their name can remain on past records for as long as each of those records is kept.</dd>
     <dt>Staff activity logs and check-in records</dt><dd>24 months. A check-in record holds the room, the check-in and due times, the stay's length and price, the number of guests, a link to the booking, and the name of the person who checked the guest in (and, if it was cancelled, who cancelled it and any note they typed). It holds no guest name or phone number: those are on the booking (see above). Some activity-log entries name the guest, for example when a request lapses or is withdrawn; they are kept for the same 24 months. <em>Applied automatically before 1 April 2027.</em></dd>
@@ -281,15 +292,16 @@
   <h2>Deleting your account and data</h2>
   <p><strong>Guests:</strong> in the RESCUE app, Home → More → Delete my account (or from My Bookings). Without the app, see <a href="/delete-account">how to request deletion</a> or email us.</p>
   <ul>
-    <li><strong>Deleted:</strong> your Google sign-in account with RESCUE, notification tokens and related counters.</li>
+    <li><strong>Deleted:</strong> your Google sign-in account with RESCUE, notification tokens, the record of payment notices we sent you, and related counters.</li>
     <li><strong>Anonymised:</strong> your past bookings and orders stay with the business for its accounts, but your name, phone number, email, notes, payment references and account link are removed.</li>
-    <li><strong>Problem reports:</strong> the reports you sent stay so that we can see how reliable a listing is, but the link to you, your message and your phone number are removed from them.</li>
+    <li><strong>Problem reports:</strong> the reports you sent stay so that we can see how reliable a listing is, but the link to you, your message and your phone number are removed from them. If you only ever used a room code, you have no account to delete: write to privacy@rescueapps.com to have a report removed.</li>
+    <li><strong>After-stay answers:</strong> the link to your account is removed. The answer, the lodge and the booking reference are kept.</li>
     <li><strong>Not yet removed:</strong> your name can appear in some staff activity-log entries and staff alerts at the businesses you dealt with (for example when a request lapses, or when you report that you have left). Deleting your account does not remove your name from these today. This will be done automatically before 1 April 2027 (see <a href="#retention">How long we keep it</a>).</li>
     <li><strong>Kept:</strong> if a business has blocked an account for misuse, a record of the anonymous account ID is kept to stop the block being bypassed. Internal IDs inside some record references may remain but no longer identify you.</li>
     <li><strong>Copies:</strong> removed details can still be recovered from the database for up to 7 days, and can remain in backup copies: scheduled backups for up to 4 weeks, and copies exported by hand for up to 30 days (see <a href="#retention">How long we keep it</a>).</li>
   </ul>
   <p>If you have an upcoming confirmed or paid booking, you will be asked to cancel it (under the business's normal rules) before deleting your account. An order that is still in progress (paid, or already with the kitchen) also stops the deletion until it is finished or cancelled; an order left unfinished for more than a day does not. Open requests that hold no payment, such as a room request the business has not yet confirmed, are cancelled automatically when you delete your account.</p>
-  <p><strong>Business owners:</strong> in the RESCUE Business app, use Delete account from the dashboard menu. Your sign-in and owner profile are deleted. You must first close any active property. Closed properties and their business records (such as staff, reservations, shifts and sales) are kept so they can be recovered and so guests keep their booking history, until you ask us to erase them. To have your business data erased, email us from your account's email address and we will erase it within 30 days.</p>
+  <p><strong>Business owners:</strong> in the RESCUE Business app, use Delete account from the dashboard menu. Your sign-in and owner profile are deleted. You must first close any active property. Closed properties and their business records (such as staff, reservations, shifts, sales, and payment and contact change records) are kept so they can be recovered and so guests keep their booking history, until you ask us to erase them. To have your business data erased, email us from your account's email address and we will erase it within 30 days.</p>
   <p><strong>Staff:</strong> your owner can remove you from the team, which deletes your PIN and signs you out. Your name may remain on past business records such as shifts and sales. To ask about your data, contact the business owner or email us.</p>
   <p>Email requests are completed within 30 days.</p>
 </section>
