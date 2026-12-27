@@ -28,7 +28,7 @@
 <body>
 <header><div class="wrap">
   <h1>RESCUE Privacy Policy</h1>
-  <p>Last updated: 26 December 2026</p>
+  <p>Last updated: 27 December 2026</p>
 </div></header>
 <main>
 
@@ -59,10 +59,11 @@
     <li><strong>Room (stay) codes</strong> – if you enter a code from a lodge, we use it to open a short session tied to that one stay so you can request breakfast or food. The session ends at checkout.</li>
     <li><strong>Notification token</strong> – if you allow notifications, we store a device token so we can send booking and order updates. It is removed when you sign out.</li>
     <li><strong>Blocks</strong> – if a business blocks your account for misuse, we keep a record of the block, including any reason its staff type (see <a href="#automated">Automated decisions and profiling</a>).</li>
-    <li><strong>Device and performance information</strong> – Google Firebase services (App Check, Play Integrity, Cloud Messaging, Performance Monitoring and Analytics) process device identifiers and app performance data to protect the service from abuse and keep it fast (see <a href="#google-collects">Information Google collects</a> and <a href="#ip-addresses">IP addresses and limits against abuse</a>).</li>
+    <li><strong>Device and performance information</strong> – Google Firebase services (App Check, Play Integrity, Cloud Messaging, Performance Monitoring, Analytics and Crashlytics) process device identifiers and app performance data to protect the service from abuse, keep it fast and fix faults (see <a href="#google-collects">Information Google collects</a> and <a href="#ip-addresses">IP addresses and limits against abuse</a>).</li>
     <li><strong>Anonymous view counts</strong> – we record that a listing was viewed, without any information about who viewed it.</li>
     <li><strong>After your stay</strong> – after you check out, the app may ask you “Was it as shown in RESCUE?”. It stops asking once you answer or close the question. If you answer or close the question, we save the lodge, your booking reference, your account, your answer (yes, no or closed), the check-out time and the time you answered. Your phone also keeps a list of the questions you closed, so it does not ask again.</li>
     <li><strong>Notices about payment details</strong> – we may notify you if a business you booked changes its payment details. We keep a note of when we last told you, and about which business, until you delete your account.</li>
+    <li><strong>Crash reports</strong> – see <a href="#crash-reports">Crash reports</a>.</li>
   </ul>
 </section>
 
@@ -104,6 +105,7 @@
     <li><strong>Actions waiting to be sent (kept on the phone)</strong> – if the connection drops, the app keeps a queue on the phone of actions it still has to send: sales, check-ins and room changes, and restaurant tickets, with the staff member's name and the items, amounts and rooms involved. Each action is removed from the phone once it has been sent. If our server refuses a check-in or room change, it is removed from the phone. If it refuses a sale, the sale stays on the phone, marked as refused, until a staff member marks it as seen. If it refuses a restaurant ticket action, it stays until a staff member retries it and it goes through. An action that still could not be sent after several tries also stays until a staff member retries it and it goes through. None of these clears by itself; otherwise they stay until the app's data is cleared on the phone, for example by uninstalling the app.</li>
     <li><strong>Device location</strong> – used only when you tap “Use my location” while setting your property's position on the map. Only the coordinates you save are stored.</li>
     <li><strong>App protection</strong> – Google Firebase App Check and Play Integrity process device attestation information to protect the service from abuse.</li>
+    <li><strong>Crash reports</strong> – see <a href="#crash-reports">Crash reports</a>. There is no switch for this in RESCUE Business.</li>
   </ul>
 </section>
 
@@ -117,7 +119,7 @@
     <li><strong>Lodge payment account details</strong> – bank, mobile money and agent-code details recorded for a lodge so that guests can pay the lodge directly. RescueApps does not take guest payments. Full account numbers are shown only to staff roles that manage payment details, and only before the lodge owner has taken over the lodge in the RESCUE Business app. Other staff, and everyone after the owner takes over, see only a masked number (the last three digits).</li>
     <li><strong>Location</strong> – the app asks for your phone's location only when you tap “Use my current location” to place a lodge on the map. It is read once, while the app is open, as a precise position. It is never read in the background and your movements are not tracked. The position saved for the lodge may be shown to guests as the lodge's location. The location picker shows a map from OpenStreetMap, so the map servers receive the usual connection details of the phone (such as its IP address) and the map area being viewed.</li>
     <li><strong>Private web form</strong> – RescueApps may send a lodge owner or manager a private link to a web form (on rescue-forms.web.app) to fill in some lodge details themselves. No sign-in is needed, the link is personal to that request, it expires after a set time, and it closes once the details are approved or if RescueApps cancels it. The form asks for text details only (no photos or payment details).</li>
-    <li><strong>Device and protection information</strong> – Google Firebase App Check and Play Integrity process device attestation information to protect the service from abuse. RESCUE OFFICE, which only our own team uses, sends crash reports through Firebase Crashlytics. They hold the type of error, the lines of code involved, and details of the phone and app version. We remove the error message before a report is sent. Reports made by Android itself may include Android's own message.</li>
+    <li><strong>Device and protection information</strong> – Google Firebase App Check and Play Integrity process device attestation information to protect the service from abuse. RESCUE OFFICE, which only our own team uses, sends crash reports through Firebase Crashlytics. They hold the type of error, the lines of code involved, an install code, and details of the phone and app version. A short start record is also sent each time the app opens. We remove the error message before a report is sent. Reports made by Android itself may include Android's own message. RESCUE OFFICE uses no Firebase Analytics, Performance Monitoring or Cloud Messaging, and has no advertising.</li>
   </ul>
   <p>RESCUE OFFICE uses the same Google Firebase backend as the other apps (database in London, europe-west2, with some processing in the United States), data is encrypted in transit, and we do not sell or share it for advertising. To ask for access to, correction of or deletion of personal data held in RESCUE OFFICE (for example a lodge owner's contact details), email <a href="mailto:privacy@rescueapps.com">privacy@rescueapps.com</a>.</p>
 </section>
@@ -133,8 +135,9 @@
     <li>To keep the service secure and prevent abuse.</li>
     <li>To warn business owners when payment or contact details change, and so that we may tell guests with a booking when payment details change, so that money is not sent to the wrong person.</li>
     <li>To learn whether what RESCUE shows about a lodge matches what guests find.</li>
+    <li>To find and fix faults in our apps.</li>
   </ul>
-  <p>We do not sell your data. RESCUE has no advertising. The RESCUE guest app uses Google Firebase Analytics to understand, in aggregate, how the app is used — for example which screens are opened and whether booking steps are completed. Each event records the lodge's ID and country, the type of space and the screen it came from, a random app-instance ID created by Firebase, basic device and app information, and an approximate location (city or region) that Google derives from your connection. It does not include your name, phone number, email address or account. We do not use the advertising ID or advertising personalisation, and we do not sell or share this data for advertising. You can switch this off at any time in the app: Profile &gt; Share anonymous usage data. The RESCUE Business app does not use Firebase Analytics.</p>
+  <p>We do not sell your data. RESCUE has no advertising. The RESCUE guest app uses Google Firebase Analytics to understand, in aggregate, how the app is used — for example which screens are opened and whether booking steps are completed. Each event records the lodge's ID and country, the type of space and the screen it came from, a random app-instance ID created by Firebase, basic device and app information, and an approximate location (city or region) that Google derives from your connection. It does not include your name, phone number, email address or account. We do not use the advertising ID or advertising personalisation, and we do not sell or share this data for advertising. You can switch this off at any time in the app: Profile &gt; Share anonymous usage data. From version 1.1.54 the same switch also stops performance monitoring and crash reports. The RESCUE Business app does not use Firebase Analytics.</p>
 </section>
 
 <section id="legal-basis">
@@ -157,7 +160,7 @@
   <h3>Our legitimate interests (or those of the business you deal with), where your rights do not outweigh them</h3>
   <ul>
     <li>Keeping the service secure and preventing abuse: server logs, limits on repeated requests, app protection checks and blocks of guest accounts.</li>
-    <li>Keeping the apps working well: Performance Monitoring.</li>
+    <li>Keeping the apps working well: Performance Monitoring and crash reports.</li>
     <li>Understanding how the guest app is used: Analytics, which you can switch off.</li>
     <li>Counting listing views.</li>
     <li>Rating places: working out each lodge's trust score and star rating from how it keeps its availability and room status up to date.</li>
@@ -193,6 +196,17 @@
   <p><strong>“Was it as shown in RESCUE?”</strong> After a stay, the app may ask you this, between 3 hours and 7 days after check-out. It stops asking once you answer or close the question. It is not sent as a notification. Your answer is not shown to other guests or to the business, and it does not change a lodge's trust score or place in the list. RESCUE administrators can read it. Answering No also opens the report screen; a report is sent only if you press send. We can switch the question off for a business that asks us to.</p>
 </section>
 
+<section id="crash-reports">
+  <h2>Crash reports</h2>
+  <p>When one of our apps stops working or part of it fails, it sends a crash report to Google Firebase Crashlytics so that we can fix the fault. A report that cannot be sent at once waits on the phone and is sent later.</p>
+  <p><strong>RESCUE (guest app), from version 1.1.54.</strong> Reports, and a short start record sent each time the app opens, are sent only while Profile &gt; Share anonymous usage data is on. It is on unless you switch it off. A report already waiting when you switch it off may still be sent.</p>
+  <p><strong>RESCUE Business, newer versions.</strong> Reports, and a short start record sent each time the app opens, are sent. There is no switch.</p>
+  <p><strong>What a report holds:</strong> the type of error, the lines of code involved, the names of the code running in the app at that moment, random install codes (with a token that goes with them), the app version, the phone model, the Android version, memory, storage, battery, screen position and similar details about the phone. A start record holds the install codes, app version, phone model and Android version.</p>
+  <p><strong>What we leave out:</strong> your name, phone number, email address, booking code, account ID and the error message.</p>
+  <p><strong>Two limits.</strong> If Android itself stops the app, the report may include Android's own error message. In the guest app, Google may attach recent anonymous usage events to a report, which can include which lodge was viewed.</p>
+  <p>Google says it keeps crash data for 90 days before starting to remove it from its live and backup systems (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>).</p>
+</section>
+
 <section>
   <h2>Payments</h2>
   <p>RESCUE does not take guest payments and never handles card details. Guests pay the business directly, using the methods that business offers, such as local mobile money or bank transfer. If you enter a payment reference in the app, it is stored so the business can match your payment.</p>
@@ -202,8 +216,9 @@
   <h2>Information Google collects</h2>
   <p>Some Google tools in our apps collect information by themselves:</p>
   <ul>
-    <li><strong>Performance Monitoring</strong> (RESCUE guest app only) records how the app performs, your mobile network operator (carrier), worked out from your mobile country and network code, and your country, worked out from your IP address. Google says it keeps events linked to an IP address for 30 days. The app has no switch for it.</li>
+    <li><strong>Performance Monitoring</strong> (RESCUE guest app only) records how the app performs, your mobile network operator (carrier), worked out from your mobile country and network code, and your country, worked out from your IP address. Google says it keeps events linked to an IP address for 30 days. From version 1.1.54 it follows Profile &gt; Share anonymous usage data. Earlier versions have no switch for it.</li>
     <li><strong>Analytics</strong> (RESCUE guest app only) works out an approximate location (city or region) from your connection. You can switch it off: Profile &gt; Share anonymous usage data.</li>
+    <li><strong>Crashlytics</strong> (all three apps) collects the crash reports and start records described under <a href="#crash-reports">Crash reports</a>.</li>
     <li><strong>Sign-in (Firebase Authentication)</strong>: Google says it keeps logged IP addresses for a few weeks.</li>
     <li><strong>The private web form's hosting (Firebase Hosting)</strong>: Google says it keeps IP address data for a few months.</li>
   </ul>
@@ -222,7 +237,7 @@
 <section>
   <h2>Who receives personal data</h2>
   <ul>
-    <li><strong>Google</strong> (Google Cloud and Firebase), our service provider for the database, servers, sign-in, notifications, app protection, analytics, performance monitoring and the web form.</li>
+    <li><strong>Google</strong> (Google Cloud and Firebase), our service provider for the database, servers, sign-in, notifications, app protection, analytics, performance monitoring, crash reporting and the web form.</li>
     <li><strong>The business you choose</strong>, for your bookings, orders and requests.</li>
     <li><strong>The business you report</strong>, which receives the message of a problem report, and your name and phone number only if you choose to share them (see <a href="#report-a-problem">Reporting a problem with a listing</a>).</li>
     <li><strong>Zoho</strong>, which handles the email you send to our rescueapps.com addresses.</li>
@@ -273,6 +288,7 @@
     <dt>Server logs, which include IP addresses</dt><dd>30 days. Records of our own administrators' actions in Google Cloud: 400 days.</dd>
     <dt>Information Google keeps</dt><dd>See <a href="#google-collects">Information Google collects</a>. Google Analytics (RESCUE guest app only) is set to keep event data for 2 months and user-level data for 14 months; the 14 months start again each time the app is used. After that, only aggregated statistics remain. These settings apply to Analytics only, not to the records in our own database.</dd>
     <dt>RESCUE OFFICE records (contacts, payment details, audit logs, web form answers)</dt><dd>A lodge's contacts and payment details while it is on RESCUE and for 24 months after. Web form requests and answers: 12 months after they are closed. Claim invitations: 90 days after use or expiry. Audit logs: 24 months. <em>Applied automatically before 1 April 2027.</em></dd>
+    <dt>Crash reports</dt><dd>Google says 90 days, then it starts removing them from its live and backup systems.</dd>
     <dt>Money and business records (invoices, receipts, payments, subscription records, sales, shifts and stock)</dt><dd>7 years, as Malawi tax law requires.</dd>
     <dt>Other records a law requires us to keep</dt><dd>For as long as that law requires.</dd>
     <dt>Emails and WhatsApp messages you send us, and privacy requests</dt><dd>Messages: 24 months after the last one. Records of privacy requests: 3 years. <em>Applied automatically before 1 April 2027.</em></dd>
